@@ -1,4 +1,5 @@
 ##NNAPI
+- 오픈소스가 아니어서 코드 확인 불가
 ***
 ##ArmNN HAL
 - AndroidNN의 모델을 ArmNN의 INetwork 오브젝트로 변환해주는 역할
