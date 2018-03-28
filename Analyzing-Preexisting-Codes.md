@@ -1,8 +1,0 @@
-NNAPI
-
-
-ArmNN HAL
-
-
-
-ArmNN
